@@ -1,0 +1,7 @@
+start_node,end_node,distance_km,street_name
+A,B,0.5,Main St
+B,C,0.8,Oak Ave
+A,D,1.2,Elm St
+D,E,0.4,Elm St
+C,E,1.5,Pine Ln
+B,D,0.6,Cross Rd

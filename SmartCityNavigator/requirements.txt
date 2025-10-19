@@ -1,0 +1,11 @@
+Flask is the core web framework for our backend.
+
+Flask
+
+Requests is used by our Flask app to make HTTP calls to the Google Maps API.
+
+requests
+
+NetworkX is used in graph_utils.py for creating and analyzing graph structures.
+
+networkx

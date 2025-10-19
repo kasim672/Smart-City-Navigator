@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart City Navigator</title>
+    <!-- Link to our future stylesheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- This is the main container for the entire application layout -->
+    <div class="app-container">
+        
+        <!-- The left-side control panel -->
+        <div class="control-panel">
+            <header>
+                <h1>Smart City Navigator</h1>
+                <p>Your intelligent route planning assistant.</p>
+            </header>
+
+            <!-- The form for user input -->
+            <div class="form-container">
+                <div class="input-group">
+                    <label for="origin">Origin</label>
+                    <input type="text" id="origin" placeholder="Enter starting point">
+                </div>
+                <div class="input-group">
+                    <label for="destination">Destination</label>
+                    <input type="text" id="destination" placeholder="Enter destination">
+                </div>
+                <button id="get-route-btn">Get Best Routes</button>
+            </div>
+
+            <!-- Area for real-time update controls -->
+            <div class="options-container">
+                <label for="realtime-toggle" class="toggle-label">
+                    <span>Enable Real-Time Updates</span>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="realtime-toggle">
+                        <span class="slider"></span>
+                    </div>
+                </label>
+            </div>
+            <!-- Map Mode Selector -->
+<div class="map-style-selector">
+    <label for="map-style">Map Mode:</label>
+    <select id="map-style">
+        <option value="default">White</option>
+        <option value="dark">Dark</option>
+        <option value="eyeSafe">Eye Safe</option>
+    </select>
+</div>
+
+            <!-- The results panel where route details will be shown -->
+            <div id="routes-panel" class="routes-panel-container">
+                <!-- This is a placeholder that will be replaced by JavaScript -->
+                <div class="placeholder">
+                    Route details will appear here.
+                </div>
+            </div>
+        </div>
+
+        <!-- The right-side container for the Google Map -->
+        <div class="map-container" id="map">
+            <!-- The map will be loaded here by the Google Maps JavaScript API -->
+        </div>
+
+    </div>
+
+    <!-- Google Maps JavaScript API script tag -->
+    <!-- The '{{ api_key }}' is a placeholder that Flask will replace with your actual API key. -->
+    <!-- The 'callback=initMap' tells the API to run our initMap function once it has loaded. -->
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBj-F8xxbYUTeOjN9SIfLkZtxM1M6SfB_k&libraries=places&callback=initMap"></script>
+    
+    <!-- Link to our future JavaScript file for frontend logic -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
